@@ -82,6 +82,7 @@
 - `Ctrl+x` will open the document in a horizontal split
 - `Ctrl+v` will open the document in a vertical split
 - `Ctrl+t` will open the document in a new tab
+- `Ctrl+]` make selected directory working directory
 - `H` will toggle show dotfiles
 - `I` will toggle gitignore files
 
